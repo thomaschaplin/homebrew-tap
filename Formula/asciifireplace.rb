@@ -3,9 +3,9 @@ class Asciifireplace < Formula
 
   desc "Crackling ASCII fireplace for your terminal"
   homepage "https://github.com/thomaschaplin/asciifireplace"
-  url "https://github.com/thomaschaplin/asciifireplace/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "b46bdf1a228a44f0484238ff2a1187d675239f1da46078c5179d511c4bf718c2"
-  license "GPL-2.0-or-later"
+  url "https://github.com/thomaschaplin/asciifireplace/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "091f060f4461bd4bdcfa6453e28c0c48e341b8f3529f73568af572183e441bbd"
+  license "MIT"
 
   depends_on "python@3.15"
 
